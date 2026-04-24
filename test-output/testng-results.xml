@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-25T01:34:02 SGT" name="Default suite" finished-at="2026-04-25T01:34:11 SGT" duration-ms="8798">
+    <groups>
+    </groups>
+    <test started-at="2026-04-25T01:34:02 SGT" name="Default test" finished-at="2026-04-25T01:34:11 SGT" duration-ms="8798">
+      <class name="clientApplication.CompleteOrderFlow">
+        <test-method signature="loginUser()[pri:1, instance:clientApplication.CompleteOrderFlow@1623b78d]" started-at="2026-04-25T01:34:02 SGT" name="loginUser" finished-at="2026-04-25T01:34:07 SGT" duration-ms="5329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUser -->
+        <test-method signature="addProduct()[pri:2, instance:clientApplication.CompleteOrderFlow@1623b78d]" started-at="2026-04-25T01:34:07 SGT" name="addProduct" finished-at="2026-04-25T01:34:08 SGT" duration-ms="940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="creatOrder()[pri:3, instance:clientApplication.CompleteOrderFlow@1623b78d]" started-at="2026-04-25T01:34:08 SGT" name="creatOrder" finished-at="2026-04-25T01:34:09 SGT" duration-ms="454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- creatOrder -->
+        <test-method signature="deleteOrder()[pri:4, instance:clientApplication.CompleteOrderFlow@1623b78d]" started-at="2026-04-25T01:34:09 SGT" name="deleteOrder" finished-at="2026-04-25T01:34:10 SGT" duration-ms="1587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteOrder -->
+        <test-method signature="deleteProduct()[pri:5, instance:clientApplication.CompleteOrderFlow@1623b78d]" started-at="2026-04-25T01:34:10 SGT" name="deleteProduct" finished-at="2026-04-25T01:34:11 SGT" duration-ms="381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProduct -->
+      </class> <!-- clientApplication.CompleteOrderFlow -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
